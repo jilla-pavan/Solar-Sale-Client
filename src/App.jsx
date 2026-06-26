@@ -8,6 +8,7 @@ import ScrollToTop from "./components/common/ScrollToTop";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import FloatingCall from "./components/common/FloatingCall";
+import FloatingActions from "./components/common/FloatingActions";
 
 function App() {
   const [isLoading, setIsLoading] = useState(true);
@@ -31,8 +32,7 @@ function App() {
           <Footer />
 
           {/* Interactive Floating Widgets */}
-          <FloatingWhatsApp />
-          <FloatingCall />
+          <FloatingActions />
           <ScrollToTop />
         </div>
       )}
