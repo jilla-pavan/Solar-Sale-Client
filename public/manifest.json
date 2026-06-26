@@ -1,0 +1,15 @@
+{
+  "short_name": "SunVolt",
+  "name": "SunVolt Energy Solutions",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#FAFAF8",
+  "theme_color": "#0B1F3A",
+  "display": "standalone"
+}
